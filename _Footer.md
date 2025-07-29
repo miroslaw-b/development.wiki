@@ -1,1 +1,1 @@
-* [Prettier](/Prettier)
+* [Prettier](./Prettier)
