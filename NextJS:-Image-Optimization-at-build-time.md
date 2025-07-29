@@ -1,5 +1,9 @@
 Dependencies:
+```bash
+npm install --save-dev next-export-optimize-images
+```
 
+Code:
 ```typescript
 // next.config.ts
 
