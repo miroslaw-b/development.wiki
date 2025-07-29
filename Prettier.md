@@ -1,7 +1,10 @@
-
-* `@trivago/prettier-plugin-sort-imports`
-
+## Dependencies:
+```bash
+npm install --save-dev @trivago/prettier-plugin-sort-imports
 ```
+
+## Prettier file:
+```json
 {
   "plugins": ["@trivago/prettier-plugin-sort-imports"],
   "printWidth": 80,
